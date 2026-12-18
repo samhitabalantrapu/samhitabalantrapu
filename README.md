@@ -4,7 +4,7 @@
 Email Me 👉 ✉️ **samhitabalantrapu@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 # 💫 About Me:
-🔭 I’m currently working on AI Research Assistant – An Agentic AI project using Python, FastAPI, LangGraph, and Ollama.<br>👯 I’m looking to collaborate on Python, Full-Stack Development, and beginner-friendly AI projects.<br>🤝 I’m looking for help with building practical applications and improving my understanding of backend development and AI workflows.<br>🌱 I’m currently learning FastAPI, and Agentic AI.
+👯 I’m looking to collaborate on Python, Full-Stack Development, and beginner-friendly AI projects.<br>🤝 I’m looking for help with building practical applications and improving my understanding of backend development and AI workflows.<br>🌱 I’m currently learning FastAPI.
 
 
 ## 🌐 Socials:
